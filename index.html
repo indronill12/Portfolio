@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indronill Dutta Nill - AIUB</title>
+<meta name="description" content="Portfolio of Indronill Dutta Nill — Computer Science &amp; Engineering student, developer and security enthusiast.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="site-header" id="top">
+  <div class="nav-wrap">
+    <a href="#top" class="logo">
+      <span class="logo-bracket">[</span>idn<span class="logo-cursor">_</span><span class="logo-bracket">]</span>
+    </a>
+
+    <nav class="primary-nav" id="primaryNav">
+      <a href="#about" class="nav-link"><span class="path">~/about</span></a>
+      <a href="#skills" class="nav-link"><span class="path">~/skills</span></a>
+      <a href="#projects" class="nav-link"><span class="path">~/projects</span></a>
+      <a href="#credentials" class="nav-link"><span class="path">~/credentials</span></a>
+      <a href="#contact" class="nav-link"><span class="path">~/contact</span></a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme" title="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+  <div class="hero-wrap">
+
+    <div class="hero-copy">
+      <p class="eyebrow">// Computer Science &amp; Engineering — AIUB</p>
+      <h1>Indronill<br>Dutta Nill</h1>
+      <p class="hero-role">Computer Science &amp; Engineering Student <span class="dot-sep">·</span> Cybersecurity Enthusiast</p>
+      <p class="hero-bio">I am a motivated Computer Science and Engineering student seeking an internship or entry-level position to apply academic knowledge in a practical environment. Passionate about technology and problem-solving, I continuously strive to learn new tools and strengthen technical skills while contributing to a team and gaining hands-on experience. </p>
+
+      <div class="hero-actions">
+        <a href="Indronill_Dutta_Nill_CV.pdf" download class="btn btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
+          Download CV
+        </a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+
+      <div class="hero-links">
+        <a href="https://linkedin.com/in/indronill-dutta-nill" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.24 8.5h4.5V23H.24V8.5zM8.5 8.5h4.3v1.98h.06c.6-1.13 2.06-2.32 4.24-2.32 4.53 0 5.37 2.98 5.37 6.86V23h-4.5v-6.98c0-1.66-.03-3.8-2.32-3.8-2.32 0-2.68 1.81-2.68 3.68V23H8.5V8.5z"/></svg>
+          <span>LinkedIn</span>
+        </a>
+        <a href="https://github.com/indronill12" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.4 7.86 10.93.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.34.96.1-.75.4-1.25.73-1.54-2.56-.29-5.26-1.28-5.26-5.71 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18.92-.26 1.91-.39 2.89-.39.98 0 1.97.13 2.89.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.44-2.7 5.42-5.28 5.7.42.36.78 1.08.78 2.17 0 1.57-.02 2.83-.02 3.22 0 .31.21.67.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a href="https://tryhackme.com/p/indronill12" target="_blank" rel="noopener" aria-label="TryHackMe">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z"/></svg>
+          <span>TryHackMe</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-photo">
+      <div class="photo-frame">
+        <img src="profile.jpg" alt="Portrait of Indronill Dutta Nill" width="640" height="640">
+        <span class="photo-status" title="Open to internships"></span>
+      </div>
+    </div>
+
+  </div>
+  <div class="hero-scroll-cue"><span></span></div>
+</section>
+
+<!-- ================= ABOUT / EDUCATION ================= -->
+<section class="section" id="about">
+  <div class="section-wrap">
+    <p class="section-eyebrow">~/about</p>
+    <h2 class="section-title">Objective &amp; education</h2>
+    <p class="section-lede">A motivated and detail-oriented Computer Science graduate seeking an internship or entry-level position where I can apply my knowledge of networking and cybersecurity. Proficient in Java, Python, C++, SQL, HTML, CSS, and JavaScript, with a strong foundation in cyber security, software testing, and network security. Eager to learn, adapt to new technologies, and contribute to innovative projects while continuously developing my technical and professional skills.</p>
+
+    <div class="about-grid">
+
+      <div class="edu-timeline">
+
+        <div class="edu-item">
+          <div class="edu-marker"><span class="edu-tag">2023 — Present</span></div>
+          <div class="edu-content">
+            <h3>BSc in Computer Science &amp; Engineering</h3>
+            <p class="edu-org">American International University-Bangladesh (AIUB)</p>
+            <p class="edu-meta">CGPA 3.10 / 4.00</p>
+          </div>
+        </div>
+
+        <div class="edu-item">
+          <div class="edu-marker"><span class="edu-tag">2021</span></div>
+          <div class="edu-content">
+            <h3>Higher Secondary Certificate (HSC)</h3>
+            <p class="edu-org">Shailkupa City College</p>
+            <p class="edu-meta">GPA 4.75 / 5.00</p>
+          </div>
+        </div>
+
+        <div class="edu-item">
+          <div class="edu-marker"><span class="edu-tag">2019</span></div>
+          <div class="edu-content">
+            <h3>Secondary School Certificate (SSC)</h3>
+            <p class="edu-org">Shailkupa Pilot Govt. High School</p>
+            <p class="edu-meta">GPA 4.44 / 5.00</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- the terminal used to sit in the hero, moved here so it has room to breathe
+           next to the timeline instead of competing with the headline for attention -->
+      <div class="about-terminal">
+        <div class="terminal-window">
+          <div class="terminal-titlebar">
+            <span class="tdot tdot-r"></span><span class="tdot tdot-y"></span><span class="tdot tdot-g"></span>
+            <span class="terminal-title">guest@indronill: ~</span>
+          </div>
+          <div class="terminal-body" id="terminalBody">
+            <!-- typed via JS -->
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section class="section section-alt" id="skills">
+  <div class="section-wrap">
+    <p class="section-eyebrow">~/skills</p>
+    <h2 class="section-title">Tech stack</h2>
+    <p class="section-lede">Tools and languages used across coursework, personal labs, and side projects.</p>
+
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <div class="skill-card-head">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          <h3>Languages</h3>
+        </div>
+        <div class="pill-row">
+          <span class="pill">Python</span>
+          <span class="pill">Java</span>
+          <span class="pill">C++</span>
+          <span class="pill">C#</span>
+          <span class="pill">JavaScript</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card-head">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          <h3>Web &amp; design</h3>
+        </div>
+        <div class="pill-row">
+          <span class="pill">HTML</span>
+          <span class="pill">CSS</span>
+          <span class="pill">JavaScript</span>
+          <span class="pill">UI/UX</span>
+          <span class="pill">PHP</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card-head">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg>
+          <h3>Database &amp; platforms</h3>
+        </div>
+        <div class="pill-row">
+          <span class="pill">MySQL</span>
+          <span class="pill">Oracle 10g</span>
+          <span class="pill">XAMPP</span>
+          <span class="pill">.NET Framework</span>
+          <span class="pill">OpenGL (GLUT)</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card-head">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg>
+          <h3>Security tools</h3>
+        </div>
+        <div class="pill-row">
+          <span class="pill">Nmap</span>
+          <span class="pill">Wireshark</span>
+          <span class="pill">Burp Suite</span>
+          <span class="pill">Hydra</span>
+          <span class="pill">SQLMap</span>
+          <span class="pill">Nessus</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card-head">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>
+          <h3>Working style</h3>
+        </div>
+        <div class="pill-row">
+          <span class="pill">Problem-solving</span>
+          <span class="pill">Analytical thinking</span>
+          <span class="pill">Communication</span>
+          <span class="pill">Project teamwork</span>
+          <span class="pill">Photography</span>
+          <span class="pill">Volunteering</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="section" id="projects">
+  <div class="section-wrap">
+    <p class="section-eyebrow">~/projects</p>
+    <h2 class="section-title">Selected builds</h2>
+    <p class="section-lede">Academic and personal projects spanning web apps, systems software, and graphics.</p>
+
+    <div class="projects-grid">
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-date">04/2026</span>
+          <h3>Agency: Travel Guide</h3>
+        </div>
+        <p class="project-desc">Helps visitors from different countries get suggestions and preferences for visiting places worldwide, enriched with sightseeing information.</p>
+        <div class="pill-row pill-row-tight">
+          <span class="pill pill-sm">HTML</span>
+          <span class="pill pill-sm">CSS</span>
+          <span class="pill pill-sm">JavaScript</span>
+          <span class="pill pill-sm">PHP</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-date">05/2025</span>
+          <h3>Farm Management System</h3>
+        </div>
+        <p class="project-desc">Intelligent agriculture monitoring solution enabling real-time data tracking and automated decision-making for crop optimization.</p>
+        <div class="pill-row pill-row-tight">
+          <span class="pill pill-sm">C#</span>
+          <span class="pill pill-sm">.NET Framework</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-date">08/2025</span>
+          <h3>A Dynamic City Scenario</h3>
+        </div>
+        <p class="project-desc">Interactive 3D city simulation implementing rendering, transformations, and animation for a dynamic, real-time visual environment.</p>
+        <div class="pill-row pill-row-tight">
+          <span class="pill pill-sm">C++</span>
+          <span class="pill pill-sm">OpenGL (GLUT)</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-date">11/2023</span>
+          <h3>Child Adoption Management System</h3>
+        </div>
+        <p class="project-desc">Database-driven web application managing adoption records, applications, and approvals via a structured relational architecture.</p>
+        <div class="pill-row pill-row-tight">
+          <span class="pill pill-sm">MySQL</span>
+          <span class="pill pill-sm">Oracle 10g</span>
+          <span class="pill pill-sm">XAMPP</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-date">11/2023</span>
+          <h3>E-Voting: Smart Election System</h3>
+        </div>
+        <p class="project-desc">Secure electronic voting application with an intuitive GUI, streamlining the election process while ensuring vote integrity.</p>
+        <div class="pill-row pill-row-tight">
+          <span class="pill pill-sm">Java</span>
+          <span class="pill pill-sm">GUI</span>
+        </div>
+      </article>
+
+      <article class="project-card project-card-more">
+        <div class="project-more-inner">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+          <p>More on GitHub</p>
+          <a href="https://github.com/indronill12" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">github.com/indronill12</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CREDENTIALS ================= -->
+<section class="section section-alt" id="credentials">
+  <div class="section-wrap">
+    <p class="section-eyebrow">~/credentials</p>
+    <h2 class="section-title">Certifications &amp; activities</h2>
+
+    <div class="credentials-grid">
+
+      <div class="cred-col">
+        <h3 class="cred-col-title">Certifications &amp; achievements</h3>
+        <ul class="log-list">
+          <li><span class="log-date">10/2025</span><span class="log-text">Basics of Artificial Intelligence: Learnings Models — Cambridge International Qualifications, UK</span></li>
+          <li><span class="log-date">11/2025</span><span class="log-text">Certificate of Appreciation — IDEAS Challenge 2025, AIUB Social Welfare Club-Shomoy</span></li>
+          <li><span class="log-date">08/2025</span><span class="log-text">Certificate of Participation — Hacker Holidays CTF Challenge, TryHackMe</span></li>
+          <li><span class="log-date">07/2024</span><span class="log-text">Poster Competition Certificate: Discovering Bangladesh through the Lens of Posters — AIUB</span></li>
+          <li><span class="log-date">12/2023</span><span class="log-text">Certificate of Achievement: Data Entry Project — BMIT Solutions LTD</span></li>
+          <li><span class="log-date">04/2023</span><span class="log-text">Cisco Networking Academy IT Essentials Certificate — AIUB</span></li>
+        </ul>
+      </div>
+
+      <div class="cred-col">
+        <h3 class="cred-col-title">Extracurricular activities</h3>
+        <ul class="log-list">
+          <li><span class="log-date">10/2023</span><span class="log-text">AIUB Social Welfare Club-Shomoy — General Member, Photographer</span></li>
+          <li><span class="log-date">10/2023</span><span class="log-text">AIUB Film Club — General Member, Cinematographer</span></li>
+        </ul>
+
+        <h3 class="cred-col-title cred-col-title-spaced">Languages</h3>
+        <div class="lang-bars">
+          <div class="lang-bar">
+            <div class="lang-bar-head"><span>Bengali</span><span class="lang-level">Native</span></div>
+            <div class="lang-track"><div class="lang-fill" style="width:100%"></div></div>
+          </div>
+          <div class="lang-bar">
+            <div class="lang-bar-head"><span>English</span><span class="lang-level">Proficient</span></div>
+            <div class="lang-track"><div class="lang-fill" style="width:80%"></div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section" id="contact">
+  <div class="section-wrap">
+    <p class="section-eyebrow">~/contact</p>
+    <h2 class="section-title">Let's talk</h2>
+    <p class="section-lede">Open to internship and entry-level opportunities. Reach out directly or send a message below.</p>
+
+    <div class="contact-grid">
+
+      <div class="contact-info">
+        <a class="contact-row" href="mailto:indronill.nill12@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+          <span>indronill.nill12@gmail.com</span>
+        </a>
+        <a class="contact-row" href="tel:+8801400163257">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13 1 .36 1.98.68 2.92a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.16-1.16a2 2 0 0 1 2.11-.45c.94.32 1.92.55 2.92.68A2 2 0 0 1 22 16.92z"/></svg>
+          <span>+880 1400-163257</span>
+        </a>
+        <div class="contact-row contact-row-static">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Kuril, Badda, Dhaka-1229</span>
+        </div>
+        <a class="contact-row" href="https://linkedin.com/in/indronill-dutta-nill" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.24 8.5h4.5V23H.24V8.5zM8.5 8.5h4.3v1.98h.06c.6-1.13 2.06-2.32 4.24-2.32 4.53 0 5.37 2.98 5.37 6.86V23h-4.5v-6.98c0-1.66-.03-3.8-2.32-3.8-2.32 0-2.68 1.81-2.68 3.68V23H8.5V8.5z"/></svg>
+          <span>linkedin.com/in/indronill-dutta-nill</span>
+        </a>
+        <a class="contact-row" href="https://github.com/indronill12" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.4 7.86 10.93.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.34.96.1-.75.4-1.25.73-1.54-2.56-.29-5.26-1.28-5.26-5.71 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18.92-.26 1.91-.39 2.89-.39.98 0 1.97.13 2.89.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.44-2.7 5.42-5.28 5.7.42.36.78 1.08.78 2.17 0 1.57-.02 2.83-.02 3.22 0 .31.21.67.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+          <span>github.com/indronill12</span>
+        </a>
+        <a class="contact-row" href="https://tryhackme.com/p/indronill12" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z"/></svg>
+          <span>tryhackme.com/p/indronill12</span>
+        </a>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <label for="fname">Name</label>
+          <input type="text" id="fname" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-row">
+          <label for="femail">Email</label>
+          <input type="email" id="femail" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-row">
+          <label for="fmsg">Message</label>
+          <textarea id="fmsg" name="message" rows="5" placeholder="What would you like to talk about?" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">
+          <span id="submitLabel">Send message</span>
+        </button>
+        <p class="form-note" id="formNote">Opens your email client with this message pre-filled.</p>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-wrap">
+    <p>&copy; <span id="year"></span> Indronill Dutta Nill.</p>
+    <p class="footer-meta">All Reserved by indronill12.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
