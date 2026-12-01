@@ -202,6 +202,135 @@
   sections.forEach(function (s) { sectionObserver.observe(s); });
 
   /* ============================================================
+     PHOTO GALLERY: FILTERS
+     ============================================================ */
+  const filterButtons = document.querySelectorAll(".filter-btn");
+  const galleryItems = Array.from(document.querySelectorAll(".gallery-item"));
+
+  filterButtons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      const filter = btn.dataset.filter;
+
+      filterButtons.forEach(function (b) {
+        const isActive = b === btn;
+        b.classList.toggle("active", isActive);
+        b.setAttribute("aria-pressed", String(isActive));
+      });
+
+      galleryItems.forEach(function (item) {
+        item.hidden = !(filter === "all" || item.dataset.category === filter);
+      });
+    });
+  });
+
+  // If a photo file isn't there yet (or fails to load), show a labelled
+  // placeholder instead of a broken-image icon.
+  document.querySelectorAll(".gallery-btn img").forEach(function (img) {
+    function markMissing() {
+      img.closest(".gallery-btn").classList.add("is-missing");
+    }
+    img.addEventListener("error", markMissing);
+    // covers the case where the image already failed before this ran
+    if (img.complete && img.naturalWidth === 0) markMissing();
+  });
+
+  /* ============================================================
+     PHOTO GALLERY: LIGHTBOX
+     ============================================================ */
+  const lightbox = document.getElementById("lightbox");
+  const lbImg = document.getElementById("lbImg");
+  const lbCaption = document.getElementById("lbCaption");
+  const lbClose = document.getElementById("lbClose");
+  const lbPrev = document.getElementById("lbPrev");
+  const lbNext = document.getElementById("lbNext");
+
+  let currentList = [];   // photos currently visible (respects the active filter)
+  let currentIndex = 0;
+  let lastFocused = null; // so focus can go back where it was on close
+
+  function visibleItems() {
+    return galleryItems.filter(function (item) {
+      return !item.hidden && !item.querySelector(".gallery-btn").classList.contains("is-missing");
+    });
+  }
+
+  function showPhoto(index) {
+    const item = currentList[index];
+    if (!item) return;
+
+    const img = item.querySelector("img");
+    const tag = item.querySelector(".gallery-tag").textContent;
+
+    lbImg.src = img.currentSrc || img.src;
+    lbImg.alt = img.alt;
+    lbCaption.textContent = tag + "  ·  " + (index + 1) + " / " + currentList.length;
+    currentIndex = index;
+
+    // no point showing arrows when there's only one photo
+    const single = currentList.length < 2;
+    lbPrev.hidden = single;
+    lbNext.hidden = single;
+  }
+
+  function openLightbox(item) {
+    currentList = visibleItems();
+    const index = currentList.indexOf(item);
+    if (index === -1) return;
+
+    lastFocused = document.activeElement;
+    showPhoto(index);
+    lightbox.hidden = false;
+    document.body.classList.add("no-scroll");
+    lbClose.focus();
+  }
+
+  function closeLightbox() {
+    lightbox.hidden = true;
+    lbImg.src = "";
+    document.body.classList.remove("no-scroll");
+    if (lastFocused) lastFocused.focus();
+  }
+
+  function step(direction) {
+    const next = (currentIndex + direction + currentList.length) % currentList.length;
+    showPhoto(next);
+  }
+
+  galleryItems.forEach(function (item) {
+    item.querySelector(".gallery-btn").addEventListener("click", function () {
+      openLightbox(item);
+    });
+  });
+
+  lbClose.addEventListener("click", closeLightbox);
+  lbPrev.addEventListener("click", function () { step(-1); });
+  lbNext.addEventListener("click", function () { step(1); });
+
+  // clicking the dark backdrop closes it too
+  lightbox.addEventListener("click", function (e) {
+    if (e.target === lightbox) closeLightbox();
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (lightbox.hidden) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") step(-1);
+    if (e.key === "ArrowRight") step(1);
+  });
+
+  // simple swipe support for phones
+  let touchStartX = null;
+  lightbox.addEventListener("touchstart", function (e) {
+    touchStartX = e.changedTouches[0].clientX;
+  }, { passive: true });
+  lightbox.addEventListener("touchend", function (e) {
+    if (touchStartX === null) return;
+    const dx = e.changedTouches[0].clientX - touchStartX;
+    if (Math.abs(dx) > 50 && currentList.length > 1) step(dx < 0 ? 1 : -1);
+    touchStartX = null;
+  }, { passive: true });
+
+  /* ============================================================
      CONTACT FORM -> MAILTO
      ============================================================ */
   const form = document.getElementById("contactForm");
